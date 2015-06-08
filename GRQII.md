@@ -3,5 +3,5 @@ PL
 * PLN SONGyingju  
 
 TC  
-1. QG LIkuirui
-2. PLN
+ 1. QG LIkuirui  
+ 2. PLN
