@@ -7,4 +7,5 @@ category GL_Adjustment
 >Description sales order 5915000311/5915000335/5915000336  
 rate  
 2015-05-27  
-6.20495
+6.20495  
+each 5040 USD
